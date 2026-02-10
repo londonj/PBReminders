@@ -1,0 +1,570 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1068A7F9BB2E272B06E9AFA9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BAC2AC48C218CD32246D0BCA /* Assets.xcassets */; };
+		10C500D814D1AC160C582DC8 /* CategoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB68E2444C692D04728A64F /* CategoryListView.swift */; };
+		1DE60ECC95A0641C14F19A6A /* PBRemindersWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63950EEB659CF898677D6A32 /* PBRemindersWatchApp.swift */; };
+		1E365AC06DB4041F97BC9AEE /* WatchConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A51E257212A65066282D04E /* WatchConfiguration.swift */; };
+		32B651219402B197A420C3A4 /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4775312A71002B9E23402C1 /* WatchConnectivityManager.swift */; };
+		47A6405B3F5BE70517E83259 /* SyncPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EBB3ED5389C1062924A8B96 /* SyncPayload.swift */; };
+		5C044675B30CE409AE08C82B /* ItemListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 072EC68FD4E7BC0E2033D6CF /* ItemListView.swift */; };
+		5EAECEC08E34657B23CDF677 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAED4B30AE7527F62A622C94 /* Assets.xcassets */; };
+		5EB0BF4F72E1C693DD26A0A6 /* ReminderDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CAB75CA28ED0D0A09141144 /* ReminderDisplayView.swift */; };
+		888D30A6DB34BF375E8F64AB /* SyncPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 730819F63D063D1262604F1A /* SyncPayload.swift */; };
+		8F7D5D5926B85F7D36F6FC4D /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = A48FF62AC6467E3CD1EBB176 /* Item.swift */; };
+		AB15435633E579C2547E9102 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC01A9304A6D021B45B94FD6 /* ContentView.swift */; };
+		B2A37AB39CF2E4AA8880130C /* WatchConfigurationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 211A59E9BD6318BFB25ABD57 /* WatchConfigurationView.swift */; };
+		DD4B40898AB483B85156995F /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A6F322C3C6642A866C591F /* Category.swift */; };
+		E008ADEFC0CFA93AF33C6A02 /* PBRemindersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09DFDD210F44BB668C9B9B87 /* PBRemindersApp.swift */; };
+		F652B3A4D4A66147B01CC4FE /* ReminderDisplayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60B62B9316AD50C1D4635E83 /* ReminderDisplayViewModel.swift */; };
+		FCD94907D304F2576A3571A4 /* PBRemindersWatch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = F8347EBE450258EBF0EBED4B /* PBRemindersWatch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		FEC7BB844B8DFCAC5D2D453A /* PhoneConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7CDF265B3CFF933165B7753 /* PhoneConnectivityManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1BF99EF7E05F1EF3B8BB9293 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E4A22DA6E5430FE1F57F3109 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 78FAB31015481B600452A220;
+			remoteInfo = "PBRemindersWatch Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		ABEE11D45C2E8FAAFC7BE747 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				FCD94907D304F2576A3571A4 /* PBRemindersWatch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		072EC68FD4E7BC0E2033D6CF /* ItemListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemListView.swift; sourceTree = "<group>"; };
+		09DFDD210F44BB668C9B9B87 /* PBRemindersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PBRemindersApp.swift; sourceTree = "<group>"; };
+		0EB68E2444C692D04728A64F /* CategoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryListView.swift; sourceTree = "<group>"; };
+		211A59E9BD6318BFB25ABD57 /* WatchConfigurationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConfigurationView.swift; sourceTree = "<group>"; };
+		3CAB75CA28ED0D0A09141144 /* ReminderDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderDisplayView.swift; sourceTree = "<group>"; };
+		60B62B9316AD50C1D4635E83 /* ReminderDisplayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderDisplayViewModel.swift; sourceTree = "<group>"; };
+		63950EEB659CF898677D6A32 /* PBRemindersWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PBRemindersWatchApp.swift; sourceTree = "<group>"; };
+		730819F63D063D1262604F1A /* SyncPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncPayload.swift; sourceTree = "<group>"; };
+		8EBB3ED5389C1062924A8B96 /* SyncPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncPayload.swift; sourceTree = "<group>"; };
+		9A51E257212A65066282D04E /* WatchConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConfiguration.swift; sourceTree = "<group>"; };
+		A48FF62AC6467E3CD1EBB176 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		A67E0BE5E18A6CE9ABAD347A /* PBReminders.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PBReminders.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8A6F322C3C6642A866C591F /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		AAED4B30AE7527F62A622C94 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AC01A9304A6D021B45B94FD6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BAC2AC48C218CD32246D0BCA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D4775312A71002B9E23402C1 /* WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityManager.swift; sourceTree = "<group>"; };
+		E7CDF265B3CFF933165B7753 /* PhoneConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneConnectivityManager.swift; sourceTree = "<group>"; };
+		F8347EBE450258EBF0EBED4B /* PBRemindersWatch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "PBRemindersWatch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		492E9193D9C0C11E26912A74 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3CAB75CA28ED0D0A09141144 /* ReminderDisplayView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		57760395FAA08DC6171C444E = {
+			isa = PBXGroup;
+			children = (
+				A466EF57FB674130FE6EA7B1 /* PBReminders */,
+				AC0EC14796C13375F03B9C1A /* PBRemindersWatch */,
+				7A82F5BFAB3AEE01E06CA7DA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		58665E633FE626250ACDE145 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				60B62B9316AD50C1D4635E83 /* ReminderDisplayViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7A82F5BFAB3AEE01E06CA7DA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A67E0BE5E18A6CE9ABAD347A /* PBReminders.app */,
+				F8347EBE450258EBF0EBED4B /* PBRemindersWatch Watch App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7E775A2C8A789618791B44BF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A8A6F322C3C6642A866C591F /* Category.swift */,
+				A48FF62AC6467E3CD1EBB176 /* Item.swift */,
+				8EBB3ED5389C1062924A8B96 /* SyncPayload.swift */,
+				9A51E257212A65066282D04E /* WatchConfiguration.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A466EF57FB674130FE6EA7B1 /* PBReminders */ = {
+			isa = PBXGroup;
+			children = (
+				BAC2AC48C218CD32246D0BCA /* Assets.xcassets */,
+				09DFDD210F44BB668C9B9B87 /* PBRemindersApp.swift */,
+				B517455231228C3D3B74C132 /* Connectivity */,
+				7E775A2C8A789618791B44BF /* Models */,
+				F58C17ADA56FBC13DAAEA5AA /* Views */,
+			);
+			path = PBReminders;
+			sourceTree = "<group>";
+		};
+		AC0EC14796C13375F03B9C1A /* PBRemindersWatch */ = {
+			isa = PBXGroup;
+			children = (
+				AAED4B30AE7527F62A622C94 /* Assets.xcassets */,
+				63950EEB659CF898677D6A32 /* PBRemindersWatchApp.swift */,
+				AFB3045BDE711C1F98E92FC7 /* Connectivity */,
+				DA1CBA938C23F5C52A9EC1C9 /* Models */,
+				58665E633FE626250ACDE145 /* ViewModels */,
+				492E9193D9C0C11E26912A74 /* Views */,
+			);
+			path = PBRemindersWatch;
+			sourceTree = "<group>";
+		};
+		AFB3045BDE711C1F98E92FC7 /* Connectivity */ = {
+			isa = PBXGroup;
+			children = (
+				D4775312A71002B9E23402C1 /* WatchConnectivityManager.swift */,
+			);
+			path = Connectivity;
+			sourceTree = "<group>";
+		};
+		B517455231228C3D3B74C132 /* Connectivity */ = {
+			isa = PBXGroup;
+			children = (
+				E7CDF265B3CFF933165B7753 /* PhoneConnectivityManager.swift */,
+			);
+			path = Connectivity;
+			sourceTree = "<group>";
+		};
+		DA1CBA938C23F5C52A9EC1C9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				730819F63D063D1262604F1A /* SyncPayload.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F58C17ADA56FBC13DAAEA5AA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0EB68E2444C692D04728A64F /* CategoryListView.swift */,
+				AC01A9304A6D021B45B94FD6 /* ContentView.swift */,
+				072EC68FD4E7BC0E2033D6CF /* ItemListView.swift */,
+				211A59E9BD6318BFB25ABD57 /* WatchConfigurationView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		78FAB31015481B600452A220 /* PBRemindersWatch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 78EFDE3A1F43D02AA0BABCEE /* Build configuration list for PBXNativeTarget "PBRemindersWatch Watch App" */;
+			buildPhases = (
+				2BACCA03B795A7C6D31355C0 /* Sources */,
+				4FB439E799C2A7D29DA3384D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "PBRemindersWatch Watch App";
+			packageProductDependencies = (
+			);
+			productName = "PBRemindersWatch Watch App";
+			productReference = F8347EBE450258EBF0EBED4B /* PBRemindersWatch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB417A1681553E581155DED3 /* PBReminders */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7AED7FA8F8D80FE11B12E6C1 /* Build configuration list for PBXNativeTarget "PBReminders" */;
+			buildPhases = (
+				D216D361688575FBB2C4BFA2 /* Sources */,
+				5928C55406D3AC33983F2236 /* Resources */,
+				ABEE11D45C2E8FAAFC7BE747 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				86D457FBCA605B4A4AD1B11F /* PBXTargetDependency */,
+			);
+			name = PBReminders;
+			packageProductDependencies = (
+			);
+			productName = PBReminders;
+			productReference = A67E0BE5E18A6CE9ABAD347A /* PBReminders.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E4A22DA6E5430FE1F57F3109 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					78FAB31015481B600452A220 = {
+						DevelopmentTeam = UUM4L6W3VF;
+						ProvisioningStyle = Automatic;
+					};
+					BB417A1681553E581155DED3 = {
+						DevelopmentTeam = UUM4L6W3VF;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E5BC2E5481BFD11ED1A6E048 /* Build configuration list for PBXProject "PBReminders" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 57760395FAA08DC6171C444E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BB417A1681553E581155DED3 /* PBReminders */,
+				78FAB31015481B600452A220 /* PBRemindersWatch Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4FB439E799C2A7D29DA3384D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5EAECEC08E34657B23CDF677 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5928C55406D3AC33983F2236 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1068A7F9BB2E272B06E9AFA9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2BACCA03B795A7C6D31355C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1DE60ECC95A0641C14F19A6A /* PBRemindersWatchApp.swift in Sources */,
+				5EB0BF4F72E1C693DD26A0A6 /* ReminderDisplayView.swift in Sources */,
+				F652B3A4D4A66147B01CC4FE /* ReminderDisplayViewModel.swift in Sources */,
+				888D30A6DB34BF375E8F64AB /* SyncPayload.swift in Sources */,
+				32B651219402B197A420C3A4 /* WatchConnectivityManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D216D361688575FBB2C4BFA2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD4B40898AB483B85156995F /* Category.swift in Sources */,
+				10C500D814D1AC160C582DC8 /* CategoryListView.swift in Sources */,
+				AB15435633E579C2547E9102 /* ContentView.swift in Sources */,
+				8F7D5D5926B85F7D36F6FC4D /* Item.swift in Sources */,
+				5C044675B30CE409AE08C82B /* ItemListView.swift in Sources */,
+				E008ADEFC0CFA93AF33C6A02 /* PBRemindersApp.swift in Sources */,
+				FEC7BB844B8DFCAC5D2D453A /* PhoneConnectivityManager.swift in Sources */,
+				47A6405B3F5BE70517E83259 /* SyncPayload.swift in Sources */,
+				1E365AC06DB4041F97BC9AEE /* WatchConfiguration.swift in Sources */,
+				B2A37AB39CF2E4AA8880130C /* WatchConfigurationView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		86D457FBCA605B4A4AD1B11F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 78FAB31015481B600452A220 /* PBRemindersWatch Watch App */;
+			targetProxy = 1BF99EF7E05F1EF3B8BB9293 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		072AC92FA20E563DD47AE6CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		515783F213E4DB855BADF769 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UUM4L6W3VF;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PBReminders;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.pbreminders.app;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pbreminders.app.watchkitapp;
+				PRODUCT_NAME = "PBReminders Watch App";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		74BAEEEC5855F72F52A7490E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UUM4L6W3VF;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pbreminders.app;
+				PRODUCT_NAME = PBReminders;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB05D7F054CC50415BFAA432 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UUM4L6W3VF;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pbreminders.app;
+				PRODUCT_NAME = PBReminders;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CB02D718D83A11A7ED296006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		F661D233FA823FB8C1A448DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UUM4L6W3VF;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = PBReminders;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.pbreminders.app;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pbreminders.app.watchkitapp;
+				PRODUCT_NAME = "PBReminders Watch App";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		78EFDE3A1F43D02AA0BABCEE /* Build configuration list for PBXNativeTarget "PBRemindersWatch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F661D233FA823FB8C1A448DE /* Debug */,
+				515783F213E4DB855BADF769 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7AED7FA8F8D80FE11B12E6C1 /* Build configuration list for PBXNativeTarget "PBReminders" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				74BAEEEC5855F72F52A7490E /* Debug */,
+				AB05D7F054CC50415BFAA432 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E5BC2E5481BFD11ED1A6E048 /* Build configuration list for PBXProject "PBReminders" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				072AC92FA20E563DD47AE6CE /* Debug */,
+				CB02D718D83A11A7ED296006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E4A22DA6E5430FE1F57F3109 /* Project object */;
+}
